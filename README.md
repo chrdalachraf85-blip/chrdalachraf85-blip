@@ -35,25 +35,56 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
-| Layer | Technologies |
-|---|---|
-| Front end | `HTML5` `CSS3` `JavaScript` `Responsive design` |
-| Tooling | `Git` `GitHub` `VS Code` |
-| Next on my list | `SQL` `PHP` |
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Layer</th>
+      <th align="center">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Front end</td>
+      <td align="center"><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Responsive design</code></td>
+    </tr>
+    <tr>
+      <td align="center">Tooling</td>
+      <td align="center"><code>Git</code> <code>GitHub</code> <code>VS Code</code></td>
+    </tr>
+    <tr>
+      <td align="center">Next on my list</td>
+      <td align="center"><code>SQL</code> <code>PHP</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
 <h2 align="center">$ cat ./stats.log</h2>
 
-<!-- If your GitHub username is not "axch", replace axch in the three URLs below. -->
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=axch&show_icons=true&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="GitHub stats for axch" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=axch&layout=compact&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=chrdalachraf85-blip&show_icons=true&custom_title=Achraf%27s%20GitHub%20Stats&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="Achraf's GitHub stats" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrdalachraf85-blip&layout=compact&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" height="165">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=axch&background=161b22&border=30363d&ring=58a6ff&fire=a371f7&currStreakNum=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub streak for axch">
+  <img src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&background=161b22&border=30363d&ring=58a6ff&fire=a371f7&currStreakNum=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="Achraf's GitHub streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chrdalachraf85-blip&custom_title=Contribution%20Graph&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff&area=true&area_color=a371f7&hide_border=true&title_color=79c0ff" alt="Contribution activity graph" width="100%">
+</p>
+
+---
+
+<h2 align="center">$ ./eat-contributions.sh</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake.svg">
+    <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg" width="100%">
+  </picture>
 </p>
 
 ---
@@ -62,7 +93,7 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/achraf-cherdal-804b85429/"><img src="https://img.shields.io/badge/LINKEDIN-ACHRAF%20CHERDAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=484f58" alt="LinkedIn: Achraf Cherdal"></a>
-  <a href="https://github.com/axch"><img src="https://img.shields.io/badge/GITHUB-%40AXCH-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=484f58" alt="GitHub: @axch"></a>
+  <a href="https://github.com/chrdalachraf85-blip"><img src="https://img.shields.io/badge/GITHUB-CHRDALACHRAF85--BLIP-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=484f58" alt="GitHub: chrdalachraf85-blip"></a>
   <a href="mailto:chrdalachraf85@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CHRDALACHRAF85%40GMAIL.COM-8957E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=484f58" alt="Email: chrdalachraf85@gmail.com"></a>
 </p>
 
