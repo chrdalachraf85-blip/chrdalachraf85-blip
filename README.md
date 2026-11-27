@@ -63,8 +63,8 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 <h2 align="center">$ cat ./stats.log</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chrdalachraf85-blip&show_icons=true&custom_title=Achraf%27s%20GitHub%20Stats&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="Achraf's GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrdalachraf85-blip&layout=compact&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=chrdalachraf85-blip&show_icons=true&hide=stars&hide_rank=true&line_height=19&card_width=380&custom_title=Achraf%27s%20GitHub%20Stats&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="Achraf's GitHub stats" width="380" height="140">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrdalachraf85-blip&layout=compact&langs_count=4&card_width=380&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" width="380" height="140">
 </p>
 
 <p align="center">
