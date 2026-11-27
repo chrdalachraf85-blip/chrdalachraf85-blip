@@ -1,65 +1,69 @@
 <div align="center">
 
-<img src="assets/profile-banner.gif" alt="Animated banner — Let's build something great" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1f6feb,50:39c5cf,100:a371f7&text=AXCH&fontColor=ffffff&fontSize=78&fontAlignY=38&desc=Web%20developer%20in%20training&descSize=22&descAlignY=62&animation=fadeIn" alt="AXCH, web developer in training" width="100%">
 
-# Achraf Cherdal
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=600&color=E6EDF3&width=520&height=170&multiline=true&repeat=false&lines=%3E+Achraf+%2F%2F+Web+developer+in+training;%3E+Location%3A+Nador%2C+Morocco;%3E+School%3A+YouCode+Nador;%3E+Status%3A+learning+web+development+daily;%3E+Goal%3A+become+a+digital+developer" alt="Achraf, web developer in training. Location: Nador, Morocco. School: YouCode Nador. Goal: become a digital developer.">
 
-### Junior Full-Stack Developer · YouCode Nador
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Web+developer+in+training;Self-taught+learner;Future+digital+developer" alt="Web developer in training, self-taught learner, future digital developer">
 
-*Learn · Build · Innovate*
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-chrdalachraf85-blip-181717?style=for-the-badge&logo=github)](https://github.com/chrdalachraf85-blip)
-[![Profile Views](https://komarev.com/ghpvc/?username=chrdalachraf85-blip&style=for-the-badge&color=7c3aed)](https://github.com/chrdalachraf85-blip)
-
-</div>
-
----
-
-## About Me
-
-- 🎓 Currently studying at **YouCode Nador**
-- 💻 Interested in **Full-Stack Development** and building useful web applications
-- 🌱 Currently learning and improving my skills in **JavaScript, APIs, and backend development**
-- 🚀 I learn by building projects and solving problems
-
-## Tech Stack
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chrdalachraf85-blip&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrdalachraf85-blip&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Most used languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
-
-</div>
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chrdalachraf85-blip&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=a78bfa&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING-1f6feb?style=for-the-badge&labelColor=484f58" alt="Status: learning">
+<img src="https://img.shields.io/badge/SCHOOL-YOUCODE%20NADOR-1f6feb?style=for-the-badge&labelColor=484f58" alt="School: YouCode Nador">
+<img src="https://img.shields.io/badge/LOCATION-NADOR-1f6feb?style=for-the-badge&labelColor=484f58" alt="Location: Nador">
 
 </div>
 
 ---
 
-<div align="center">
+<h2 align="center">$ cat ./about.txt</h2>
 
-**Thanks for visiting my profile!**
+I'm Achraf, a student at YouCode Nador teaching myself web development. I build my skills project by project and I'm working toward becoming a digital developer.
 
-*Always learning. Always building.*
+**Next step:** publish my first real projects and keep shipping something new every week.
 
-</div>
+---
+
+<h2 align="center">$ ls ./tech-stack --icons</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
+
+| Layer | Technologies |
+|---|---|
+| Front end | `HTML5` `CSS3` `JavaScript` `Responsive design` |
+| Tooling | `Git` `GitHub` `VS Code` |
+| Next on my list | `SQL` `PHP` |
+
+---
+
+<h2 align="center">$ cat ./stats.log</h2>
+
+<!-- If your GitHub username is not "axch", replace axch in the three URLs below. -->
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=axch&show_icons=true&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="GitHub stats for axch" height="165">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=axch&layout=compact&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" height="165">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=axch&background=161b22&border=30363d&ring=58a6ff&fire=a371f7&currStreakNum=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="GitHub streak for axch">
+</p>
+
+---
+
+<h2 align="center">$ curl --social axch</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/achraf-cherdal-804b85429/"><img src="https://img.shields.io/badge/LINKEDIN-ACHRAF%20CHERDAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=484f58" alt="LinkedIn: Achraf Cherdal"></a>
+  <a href="https://github.com/axch"><img src="https://img.shields.io/badge/GITHUB-%40AXCH-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=484f58" alt="GitHub: @axch"></a>
+  <a href="mailto:chrdalachraf85@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CHRDALACHRAF85%40GMAIL.COM-8957E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=484f58" alt="Email: chrdalachraf85@gmail.com"></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:a371f7,50:39c5cf,100:1f6feb" alt="" width="100%">
