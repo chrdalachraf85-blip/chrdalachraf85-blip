@@ -71,10 +71,6 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
   <img src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&background=161b22&border=30363d&ring=58a6ff&fire=a371f7&currStreakNum=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="Achraf's GitHub streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chrdalachraf85-blip&custom_title=Contribution%20Graph&bg_color=0d1117&color=58a6ff&line=a371f7&point=ffffff&area=true&area_color=a371f7&hide_border=true&title_color=79c0ff" alt="Contribution activity graph" width="100%">
-</p>
-
 ---
 
 <h2 align="center">$ ./eat-contributions.sh</h2>
