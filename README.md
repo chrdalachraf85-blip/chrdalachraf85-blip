@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1f6feb,50:39c5cf,100:a371f7&text=AXCH&fontColor=ffffff&fontSize=78&fontAlignY=38&desc=Web%20developer%20in%20training&descSize=22&descAlignY=62&animation=fadeIn" alt="AXCH, web developer in training" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0B0B,50:111111,85:7F1D1D,100:0B0B0B&text=AXCH&fontColor=ffffff&fontSize=78&fontAlignY=38&desc=Web%20developer%20in%20training&descSize=22&descAlignY=62&animation=fadeIn" alt="AXCH, web developer in training" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=600&color=E6EDF3&width=520&height=170&multiline=true&repeat=false&lines=%3E+Achraf+%2F%2F+Web+developer+in+training;%3E+Location%3A+Nador%2C+Morocco;%3E+School%3A+YouCode+Nador;%3E+Status%3A+learning+web+development+daily;%3E+Goal%3A+become+a+digital+developer" alt="Achraf, web developer in training. Location: Nador, Morocco. School: YouCode Nador. Goal: become a digital developer.">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Web+developer+in+training;Self-taught+learner;Future+digital+developer" alt="Web developer in training, self-taught learner, future digital developer">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=E53935&center=true&vCenter=true&width=700&height=60&lines=Web+developer+in+training;Self-taught+learner;Future+digital+developer" alt="Web developer in training, self-taught learner, future digital developer">
 
 <br>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING-1f6feb?style=for-the-badge&labelColor=484f58" alt="Status: learning">
-<img src="https://img.shields.io/badge/SCHOOL-YOUCODE%20NADOR-1f6feb?style=for-the-badge&labelColor=484f58" alt="School: YouCode Nador">
-<img src="https://img.shields.io/badge/LOCATION-NADOR-1f6feb?style=for-the-badge&labelColor=484f58" alt="Location: Nador">
+<img src="https://img.shields.io/badge/STATUS-LEARNING-E53935?style=for-the-badge&labelColor=303030" alt="Status: learning">
+<img src="https://img.shields.io/badge/SCHOOL-YOUCODE%20NADOR-8B0000?style=for-the-badge&labelColor=303030" alt="School: YouCode Nador">
+<img src="https://img.shields.io/badge/LOCATION-NADOR-666666?style=for-the-badge&labelColor=303030" alt="Location: Nador">
 
 </div>
 
@@ -27,12 +27,12 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 <h2 align="center">$ ls ./tech-stack --icons</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/HTML5-303030?style=for-the-badge&logo=html5&logoColor=E53935" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-303030?style=for-the-badge&logo=css3&logoColor=E53935" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-303030?style=for-the-badge&logo=javascript&logoColor=E53935" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-303030?style=for-the-badge&logo=git&logoColor=E53935" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-303030?style=for-the-badge&logo=github&logoColor=E53935" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-303030?style=for-the-badge&logo=visualstudiocode&logoColor=E53935" alt="VS Code">
 </p>
 
 <table align="center">
@@ -63,12 +63,11 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 <h2 align="center">$ cat ./stats.log</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chrdalachraf85-blip&show_icons=true&hide=stars&hide_rank=true&line_height=19&card_width=380&custom_title=Achraf%27s%20GitHub%20Stats&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9&icon_color=a371f7" alt="Achraf's GitHub stats" width="380" height="140">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrdalachraf85-blip&layout=compact&langs_count=4&card_width=380&bg_color=161b22&border_color=30363d&title_color=79c0ff&text_color=c9d1d9" alt="Most used languages" width="380" height="140">
+  <a href="https://github.com/chrdalachraf85-blip">View Achraf's GitHub profile and activity</a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&background=161b22&border=30363d&ring=58a6ff&fire=a371f7&currStreakNum=58a6ff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&stroke=30363d" alt="Achraf's GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&background=161616&border=3A3A3A&ring=E53935&fire=E53935&currStreakNum=F2F2F2&currStreakLabel=E53935&sideNums=F2F2F2&sideLabels=B0B0B0&dates=8B8B8B&stroke=3A3A3A" alt="Achraf's GitHub streak">
 </p>
 
 ---
@@ -88,9 +87,9 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 <h2 align="center">$ curl --social axch</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/achraf-cherdal-804b85429/"><img src="https://img.shields.io/badge/LINKEDIN-ACHRAF%20CHERDAL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=484f58" alt="LinkedIn: Achraf Cherdal"></a>
-  <a href="https://github.com/chrdalachraf85-blip"><img src="https://img.shields.io/badge/GITHUB-CHRDALACHRAF85--BLIP-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=484f58" alt="GitHub: chrdalachraf85-blip"></a>
-  <a href="mailto:chrdalachraf85@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CHRDALACHRAF85%40GMAIL.COM-8957E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=484f58" alt="Email: chrdalachraf85@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/achraf-cherdal-804b85429/"><img src="https://img.shields.io/badge/LINKEDIN-ACHRAF%20CHERDAL-E53935?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=303030" alt="LinkedIn: Achraf Cherdal"></a>
+  <a href="https://github.com/chrdalachraf85-blip"><img src="https://img.shields.io/badge/GITHUB-CHRDALACHRAF85--BLIP-666666?style=for-the-badge&logo=github&logoColor=white&labelColor=303030" alt="GitHub: chrdalachraf85-blip"></a>
+  <a href="mailto:chrdalachraf85@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CHRDALACHRAF85%40GMAIL.COM-8B0000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=303030" alt="Email: chrdalachraf85@gmail.com"></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:a371f7,50:39c5cf,100:1f6feb" alt="" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:0B0B0B,50:7F1D1D,100:0B0B0B" alt="" width="100%">
