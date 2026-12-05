@@ -76,9 +76,9 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake.svg">
-    <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg?v=red">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake.svg?v=red">
+    <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/chrdalachraf85-blip/chrdalachraf85-blip/output/github-snake-dark.svg?v=red" width="100%">
   </picture>
 </p>
 
