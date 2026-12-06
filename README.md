@@ -63,11 +63,33 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
 <h2 align="center">$ cat ./stats.log</h2>
 
 <p align="center">
-  <a href="https://github.com/chrdalachraf85-blip">View Achraf's GitHub profile and activity</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg">
+    <img src="./assets/profile-cards/overview.light.svg" alt="GitHub profile overview: contributions, stars, followers, pull requests, issues, and repositories" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=chrdalachraf85-blip&background=161616&border=3A3A3A&ring=E53935&fire=E53935&currStreakNum=F2F2F2&currStreakLabel=E53935&sideNums=F2F2F2&sideLabels=B0B0B0&dates=8B8B8B&stroke=3A3A3A" alt="Achraf's GitHub streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg">
+    <img src="./assets/profile-cards/contributions.light.svg" alt="GitHub contribution calendar and streaks" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg">
+    <img src="./assets/profile-cards/lifetime.light.svg" alt="GitHub contribution history across all years" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/composition.dark.svg">
+    <img src="./assets/profile-cards/composition.light.svg" alt="Contribution breakdown by commits, pull requests, issues, and reviews" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/rhythm.dark.svg">
+    <img src="./assets/profile-cards/rhythm.light.svg" alt="Contribution activity by weekday and month" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg">
+    <img src="./assets/profile-cards/languages.light.svg" alt="Programming language breakdown across public repositories" width="100%">
+  </picture>
 </p>
 
 ---

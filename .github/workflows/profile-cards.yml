@@ -1,0 +1,32 @@
+name: Generate Profile Stats
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7
+
+      - name: Generate profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: overview,contributions,lifetime,composition,rhythm,languages
+          output-dir: assets/profile-cards
+          themes: light,dark
+          palette: orange
+          legend: scale
+          commit: true
+          commit-message: "chore: refresh profile stats [skip ci]"
