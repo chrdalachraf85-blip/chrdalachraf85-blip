@@ -20,7 +20,6 @@
 
 I'm Achraf, a student at YouCode Nador teaching myself web development. I build my skills project by project and I'm working toward becoming a digital developer.
 
-**Next step:** publish my first real projects and keep shipping something new every week.
 
 ---
 
@@ -52,8 +51,8 @@ I'm Achraf, a student at YouCode Nador teaching myself web development. I build 
       <td align="center"><code>Git</code> <code>GitHub</code> <code>VS Code</code></td>
     </tr>
     <tr>
-      <td align="center">Next on my list</td>
-      <td align="center"><code>SQL</code> <code>PHP</code></td>
+      <td align="center">Currently learning</td>
+      <td align="center"><code>React</code></td>
     </tr>
   </tbody>
 </table>
